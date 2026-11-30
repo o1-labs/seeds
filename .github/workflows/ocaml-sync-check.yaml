@@ -12,9 +12,9 @@ on:
           - "gcr.io/o1labs-192920/mina-daemon"
           - "europe-west3-docker.pkg.dev/o1labs-192920/euro-docker-repo/mina-daemon"
       image_tag:
-        description: "Mina daemon image tag (e.g. 4.0.0-6850301-bookworm-mainnet)"
+        description: "Mina daemon image tag (e.g. 4.0.4-c9e2eac-noble-mainnet)"
         required: false
-        default: "4.0.0-6850301-bookworm-mainnet"
+        default: "4.0.4-c9e2eac-noble-mainnet"
   schedule:
     - cron: "30 0 * * 1,4" # Shift by 30 minutes for Monday, Thursday
 concurrency:
