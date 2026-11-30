@@ -1,1 +1,2 @@
+/dns4/seed-1.mainnet.gcp.o1test.net/tcp/10003/p2p/12D3KooWJPpzTxxYaWThidUPkGqyrD1E1kjx48pbqdnUbpQZFczy
 /dns4/seed-4.mainnet.gcp.o1test.net/tcp/10003/p2p/12D3KooWG3xHqa1J4spNkkDk4yS3VmUiCA2pxM4xHyEeKccNcGfK
